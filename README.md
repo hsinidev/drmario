@@ -1,18 +1,22 @@
 <div align="center">
-# 🚀 Drmario
-### *High-Performance Interactive Web Experience & Canvas Engine*
 
-<p align="center">
-  [![Architect](https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white)](https://hsini.dev)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hsini.dev)
-  [![Language](https://img.shields.io/badge/Language-HTML-f59e0b?style=for-the-badge)](https://github.com/hsinidev)
-  [![Framework](https://img.shields.io/badge/Framework-WebGL%20/%20HTML5%20Canvas-6366f1?style=for-the-badge)](https://github.com/hsinidev)
-  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Drmario&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" style="max-width: 100%; border-radius: 12px; margin-bottom: 20px;" alt="Drmario Header Banner" />
+
+  <h1>🚀 Drmario</h1>
+  <p><em>High-Performance Interactive Web Experience & Canvas Engine</em></p>
+
+  <p align="center">
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white" alt="Architect: Hsini Mohamed" /></a>
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio: hsini.dev" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Language-HTML-e34c26?style=for-the-badge" alt="Language: HTML" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Framework-WebGL%20/%20HTML5%20Canvas-6366f1?style=for-the-badge" alt="Framework: WebGL / HTML5 Canvas" /></a>
+    <a href="https://github.com/hsinidev/drmario"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT" /></a>
+  </p>
 
 </div>
 
 ---
+
 ## 🌟 Executive Overview
 
 **Drmario** delivers a fast, responsive, and cross-platform browser experience built with **HTML** and hardware-accelerated canvas rendering.
@@ -25,6 +29,7 @@
 - **Local Storage State**: Automatic session persistence and state restoration.
 
 ---
+
 ## 🏗️ Architecture & Technology Stack
 
 - **Primary Language**: `HTML`
@@ -32,76 +37,6 @@
 - **Design Pattern**: Modular Clean Architecture / Domain-Driven Design
 - **License**: MIT Open Source Attribution
 
-## 📖 Deep-Dive Technical Documentation
-
-# Drmario - Play Online for Free
-
-## Overview
-Play Drmario online for free. Unblocked and available on all devices. Experience the best Drmario gameplay now!
-
-### Game Details & Guide
-Drmario Game Guide
-
-
-
-Game Overview
-
-Drmario is a classic side-scrolling action game that was first released in 1986 by Capcom. It's a challenging platformer where you control Mario as he navigates through levels, fighting enemies and collecting power-ups to progress.
-
-
-How to Play
-
-To play Drmario, follow these steps:
-
-- The game is played on a grid-based level, with each cell representing a space on the screen.
-- You can move Mario left or right using the arrow keys (or WASD keys for PC players).
-- To jump, press down on the corresponding key. You can also use power-ups like mushrooms to increase your jumping height and fire flowers to throw projectiles at enemies.
-- The goal is to reach the end of each level while avoiding enemies and obstacles.
-
-
-Tips and Tricks for Success
-
-Here are some valuable tips to help you succeed in Drmario:
-
-- Keep an eye on your health bar; if it's empty, you're about to die. Use power-ups or items to regain health.
-- Pay attention to the background tiles; certain tiles will cause Mario to jump higher or farther when hit.
-- Take advantage of hidden paths and secret areas to find extra lives or bonus points.
-- Experiment with different jumps to defeat enemies; some require specific timing or positioning.
-- Keep moving left and right to avoid hazards like pits, lava, and spikes.
-
-
-Why You Should Play It
-
-Drmario is a timeless classic that offers countless hours of entertainment. Here are some reasons why you should try playing it:
-
-- Its challenging gameplay makes for an engaging experience; you'll need to stay focused and strategic.
-- The game's level design is cleverly crafted, with each level requiring you to adapt to new situations and obstacles.
-- Drmario has a rich soundtrack that complements the game's atmosphere perfectly.
-- The game's colorful graphics have stood the test of time, and its aesthetic still holds up today.
-
-
-Other Game Information
-
-game wiki page
-. You can also check out online forums or communities dedicated to Drmario fans for tips, tricks, and discussion.
-
-## Technical Specifications
-- **Technology**: HTML5
-- **Compatible Browsers**: Chrome, Firefox, Safari, Edge
-- **Architecture**: Client-side execution (HTML5/JavaScript)
-
-## About the Project
-This game is part of a curated collection of high-performance web games maintained by **HSINI MOHAMED**. The project focuses on providing unblocked, fast-loading, and responsive gaming experiences to users worldwide.
-
-**HSINI MOHAMED**
-- **Email**: [hsini.web@gmail.com](mailto:hsini.web@gmail.com)
-- **Website**: [https://unlockedgames.io](https://unlockedgames.io)
-- **Portfolio**: [Explore more games](https://unlockedgames.io)
-
----
-© 2024 **HSINI MOHAMED**. All games are hosted and maintained for educational and entertainment purposes.
-
----
 ## 🚀 Quick Start & Installation
 
 ### 1. Clone the Repository
